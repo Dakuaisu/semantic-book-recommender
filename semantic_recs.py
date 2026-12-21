@@ -15,7 +15,7 @@ tone_mapping = {
     "Angry": "anger",
     "Suspenseful": "fear",
     "Sad": "sadness",
-    "Disturbing": "digust"
+    "Disturbing": "disgust"
 }
 
 

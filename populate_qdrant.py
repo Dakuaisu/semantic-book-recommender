@@ -16,7 +16,7 @@ huggingface_embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers
 # qdrant_api_key = st.secrets["qdrant"]["API_KEY"]
 # qdrant_url = st.secrets["qdrant"]["URL"]
 
-raw_documents = TextLoader("tagged_description.txt").load()
+raw_documents = TextLoader("data/tagged_description.txt").load()
 text_splitter = CharacterTextSplitter(chunk_size=0, chunk_overlap=0, separator="\n")
 documents = text_splitter.split_documents(raw_documents)
 

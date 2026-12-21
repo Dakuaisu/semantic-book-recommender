@@ -29,15 +29,15 @@ qdrant_url = st.secrets["qdrant"]["URL"]
 
 huggingface_embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
 
-books= pd.read_csv("books_with_emotions.csv")
+books= pd.read_csv("data/books_with_emotions.csv")
 
 books["large_thumbnail"] = books["thumbnail"] + "&fife=w800"
 
 books["large_thumbnail"] = books["thumbnail"].fillna("").apply(
-    lambda x: x + "&fife=w800" if x.strip() != "" else "no-cover-found.jpg"
+    lambda x: x + "&fife=w800" if x.strip() != "" else "assets/no-cover-found.jpg"
 )
 
-#raw_documents = TextLoader("tagged_description.txt").load()
+#raw_documents = TextLoader("data/tagged_description.txt").load()
 #text_splitter = CharacterTextSplitter(chunk_size=0, chunk_overlap=0, separator="\n")
 #documents = text_splitter.split_documents(raw_documents)
 

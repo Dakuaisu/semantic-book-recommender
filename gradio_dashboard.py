@@ -2,7 +2,7 @@ import gradio as gr
 import pandas as pd
 from semantic_recs import recommend_books
 
-books = pd.read_csv("books_with_emotions.csv")
+books = pd.read_csv("data/books_with_emotions.csv")
 
 categories = ["All"] + sorted(books["simple_categories"].unique())
 tones = ["All"] + ["Happy", "Surprising", "Angry", "Suspenseful", "Sad", "Disturbing"]

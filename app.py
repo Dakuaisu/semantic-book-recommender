@@ -70,7 +70,7 @@ if page == "Home":
     with col2:
         category = st.selectbox(
             "🏷️ Category:",
-            ["All", "Fiction", "Non-Fiction", "Children's Nonfiction", "Children's Fiction"]
+            ["All", "Fiction", "Nonfiction", "Children's Nonfiction", "Children's Fiction"]
         )
         emotion = st.selectbox(
             "💫 Emotional Tone:",

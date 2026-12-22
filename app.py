@@ -99,8 +99,8 @@ if page == "Home":
                 try:
                     results = retrieve_semantic_recs(
                         query=description,
-                        category=None if category == "All" else category,
-                        tone=None if emotion == "All" else emotion,
+                        category=category,
+                        tone=emotion,
                         final_top_k=top_k
                     )
                     st.success("✨ Here are your recommended books:")
